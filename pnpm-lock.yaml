@@ -16,7 +16,7 @@ importers:
         version: https://codeload.github.com/jackreuben197-ui/h5-cc-bridge/tar.gz/11736ea1ad5ac724d42cbef78cd56004d91cde94
       '@silenthill/h5-cc-i18n':
         specifier: github:jackreuben197-ui/h5-cc-i18n#dev_merge_1201
-        version: https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/d8bd97ecc4d5af4e38f3c9850165079410648ef3
+        version: https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/aa5a2e5b4d034e2f82f3b5adf83e935fabcbdfff
       '@types/gapi':
         specifier: ^0.0.43
         version: 0.0.43
@@ -74,8 +74,8 @@ packages:
     resolution: {gitHosted: true, tarball: https://codeload.github.com/jackreuben197-ui/h5-cc-bridge/tar.gz/11736ea1ad5ac724d42cbef78cd56004d91cde94}
     version: 0.1.0
 
-  '@silenthill/h5-cc-i18n@https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/d8bd97ecc4d5af4e38f3c9850165079410648ef3':
-    resolution: {gitHosted: true, integrity: sha512-b6VxidZhwyBMzrUjYRrOkp2EZS630kHotpQvgSm8YWhKuNqIcPrG7Ikk6ud8NRejwV/W9ZRO5kVPbsajUN1yOQ==, tarball: https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/d8bd97ecc4d5af4e38f3c9850165079410648ef3}
+  '@silenthill/h5-cc-i18n@https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/aa5a2e5b4d034e2f82f3b5adf83e935fabcbdfff':
+    resolution: {gitHosted: true, integrity: sha512-3GQIpv/z2qiiXQgz3KlgUYXQog0mkH5WmCXHAk0iRoiPyhasYdwDuCl8NxPyvdSSiFxvO3ojfM14IZh1Ypf0Cg==, tarball: https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/aa5a2e5b4d034e2f82f3b5adf83e935fabcbdfff}
     version: 1.0.0
 
   '@types/gapi@0.0.43':
@@ -630,7 +630,7 @@ snapshots:
 
   '@silenthill/h5-cc-bridge@https://codeload.github.com/jackreuben197-ui/h5-cc-bridge/tar.gz/11736ea1ad5ac724d42cbef78cd56004d91cde94': {}
 
-  '@silenthill/h5-cc-i18n@https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/d8bd97ecc4d5af4e38f3c9850165079410648ef3': {}
+  '@silenthill/h5-cc-i18n@https://codeload.github.com/jackreuben197-ui/h5-cc-i18n/tar.gz/aa5a2e5b4d034e2f82f3b5adf83e935fabcbdfff': {}
 
   '@types/gapi@0.0.43': {}
 
